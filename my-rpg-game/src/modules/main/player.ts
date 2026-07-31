@@ -13,5 +13,11 @@ export const player: RpgPlayerHooks = {
         if (action == 'escape') {
             player.callMainMenu()
         }
-    }
+    },
+     onMove(player: RpgPlayer) {
+        console.log("onMove") // This hook is never called.
+     },
+     onDisconnected(player: RpgPlayer) {
+        console.log("onDisconnected")  // This hook is never called.
+     }
 }
