@@ -4,7 +4,10 @@
   "main": "index.js",
   "scripts": {
     "dev": "vite",
-    "build": "vite build"
+    "dev:mmorpg": "RPG_TYPE=mmorpg vite",
+    "build": "vite build",
+    "build:mmorpg": "RPG_TYPE=mmorpg vite build",
+    "publish:maps": "tsx src/entries/publish-maps.ts"
   },
   "keywords": [],
   "author": "",
